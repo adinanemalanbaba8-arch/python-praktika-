@@ -9,3 +9,5 @@
 
     pip install -r requirements.txt
     python zadanie1.py
+
+- zadanie5.py: анализ данных средствами pandas
